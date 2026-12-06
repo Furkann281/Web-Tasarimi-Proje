@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="tr">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Ana Sayfa | Karadeniz Teknik Üniversitesi
+  </title>
+  <link href="img/favicon.png" rel="icon"/>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+  <link href="css/style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <!-- ÜST MENÜ (header): logo + menü. Her sayfada aynıdır -->
+  <header class="site-header on-hero">
+   <div class="bar">
+    <a class="brand" href="index.html">
+     <img alt="Karadeniz Teknik Üniversitesi 1955 logosu" class="logo" height="56" src="img/ktu-logo.png" width="125"/>
+    </a>
+    <button aria-controls="nav" aria-expanded="false" class="menu-btn">
+     Menü
+    </button>
+    <nav aria-label="Ana menü" id="nav">
+     <ul>
+      <li>
+       <a aria-current="page" href="index.html">
+        Ana Sayfa
+       </a>
+      </li>
+      <li class="has-sub">
+       <a href="tarihce.html">
+        Kurumsal
+       </a>
+       <ul class="sub">
+        <li>
+         <a href="tarihce.html">
+          Tarihçe
+         </a>
+        </li>
+        <li>
+         <a href="index.html#fakulteler">
+          Fakülteler
+         </a>
+        </li>
+        <li>
+         <a href="index.html#kampusler">
+          Kampüsler
+         </a>
+        </li>
+       </ul>
+      </li>
+      <li class="has-sub">
+       <a href="ogrenci-hayati.html">
+        Öğrenci Hayatı
+       </a>
+       <ul class="sub">
+        <li>
+         <a href="ogrenci-hayati.html#takvim">
+          Akademik Takvim
+         </a>
+        </li>
+        <li>
+         <a href="ogrenci-hayati.html#yemek">
+          Yemek Listesi
+         </a>
+        </li>
+       </ul>
+      </li>
+      <li>
+       <a href="haberler.html">
+        Haberler
+       </a>
+      </li>
+      <li>
+       <a href="https://bys.ktu.edu.tr/" rel="noopener" target="_blank">
+        Öğrenci Bilgi Sistemi
+       </a>
+      </li>
+      <li>
+       <a href="iletisim.html">
+        İletişim
+       </a>
+      </li>
+     </ul>
+    </nav>
+   </div>
+  </header>
+  <main>
+   <!-- HERO VİDEO BÖLÜMÜ: arka planda sessiz döngülü video + başlık + butonlar -->
+   <section class="hero">
+    <video autoplay="" loop="" muted="" playsinline="" poster="img/hero-poster.jpg">
+     <source src="video/hero.mp4" type="video/mp4"/>
+    </video>
+    <div class="hero-shade">
+    </div>
+    <div class="hero-text">
+     <h1>
+      Karadeniz'in bilim yolculuğu 1955'ten beri sürüyor.
+     </h1>
+     <p>
+      Trabzon'da 12 fakülte ve 9 yerleşkede eğitim, araştırma ve üretim.
+     </p>
+     <div class="btns">
+      <a class="btn primary" href="tarihce.html">
+       Tarihçemizi oku
+      </a>
+      <a class="btn ghost" href="#fakulteler">
+       Fakülteleri keşfet
+      </a>
+     </div>
+    </div>
+   </section>
+   <!-- HIZLI ERİŞİM: dört büyük link -->
+   <section aria-label="Hızlı erişim" class="quick">
+    <ul>
+     <li>
+      <a href="https://bys.ktu.edu.tr/" rel="noopener" target="_blank">
+       Öğrenci Bilgi Sistemi
+      </a>
+     </li>
+     <li>
+      <a href="ogrenci-hayati.html#takvim">
+       Akademik Takvim
+      </a>
+     </li>
+     <li>
+      <a href="ogrenci-hayati.html#yemek">
+       Yemek Listesi
+      </a>
+     </li>
+     <li>
+      <a href="iletisim.html">
+       Bize Ulaşın
+      </a>
+     </li>
+    </ul>
+   </section>
+   <!-- SON HABERLER: 3 haber, tamamı Haberler sayfasında -->
+   <section class="section" id="haberler">
+    <div class="wrap">
+     <div class="row-head">
+      <h2>
+       Son haberler
+      </h2>
+      <a href="haberler.html">
+       Tüm haberler
+      </a>
+     </div>
+     <div class="news-grid">
+      <article class="news-card" data-cat="Araştırma">
+       <div class="news-top">
+        <span class="tag">
+         Araştırma
+        </span>
+        <time>
+         2 Aralık 2026
+        </time>
+       </div>
+       <div class="news-body">
+        <h3>
+         Enerji dağıtım sektörü için stratejik Ar-Ge projesi KTÜ koordinasyonunda yürütülecek
+        </h3>
+        <p>
+         Akıllı şebeke uygulamalarıyla elektrik dağıtımında arz güvenliğini artırmayı hedefleyen proje, EPDK finansmanı ve AYEDAŞ iş birliğiyle hayata geçecek.
+        </p>
+        <details class="more">
+         <summary>
+          Ayrıntılar
+         </summary>
+         <ul>
+          <li>
+           Proje, enerji dağıtım sektörünün dijital dönüşümüne katkı sağlamayı amaçlıyor.
+          </li>
+          <li>
+           Finansmanı EPDK sağlıyor, iş sahibi AYEDAŞ.
+          </li>
+          <li>
+           Ar-Ge sorumlusu, Mühendislik Fakültesi Elektrik-Elektronik Mühendisliği Bölümü'nden Prof. Dr. İsmail Hakkı Çavdar.
+          </li>
+          <li>
+           Ekipte KTÜ'nün yanı sıra başka üniversitelerden akademisyenler, lisansüstü öğrenciler ve sektör mühendisleri var.
+          </li>
+          <li>
+           Gizlilik sözleşmesi nedeniyle proje adı paylaşılmadı. Çalışmalar veri odaklı analiz, karar destek, izleme ve haberleşme altyapıları ile yeni nesil dijital enerji yönetimini kapsıyor.
+          </li>
+         </ul>
+        
+       </div>
+      </article>
+      <article class="news-card" data-cat="Uluslararası">
+       <div class="news-top">
+        <span class="tag">
+         Uluslararası
+        </span>
+        <time>
+         23 Kasım 2026
+        </time>
+       </div>
+       <div class="news-body">
+        <h3>
+         KTÜ'de en geniş katılımlı uluslararası Erasmus+ etkinliği yapıldı
+        </h3>
+        <p>
+         15 ülkeden 32 üniversite ve 172 öğrencinin katıldığı karma yoğun program, KTÜ'de düzenlenen en büyük uluslararası Erasmus+ etkinliği oldu.
+        </p>
+        <details class="more">
+         <summary>
+          Ayrıntılar
+         </summary>
+         <ul>
+          <li>
+           Konu: dijital çağda video oyunlarının kişisel gelişime etkisi.
+          </li>
+          <li>
+           Çevrim içi oturumlar 9-13 Kasım, yüz yüze oturumlar 16-20 Kasım 2026 tarihlerinde yapıldı.
+          </li>
+          <li>
+           Katılım: 15 ülke, 32 üniversite, 172 öğrenci ve 5 akademisyen.
+          </li>
+          <li>
+           Organizasyonu Değişim Programları Koordinatörlüğü üstlendi. Program, Erasmus+ KA131 karma yoğun program (BIP) türünde.
+          </li>
+          <li>
+           Etkinlik, Araştırma Üniversitesi hedeflerine de katkı sağladı.
+          </li>
+         </ul>
+        
+       </div>
+      </article>
+      <article class="news-card" data-cat="Öğrenci">
+       <div class="news-top">
+        <span class="tag">
+         Öğrenci
+        </span>
+        <time>
+         20 Kasım 2026
+        </time>
+       </div>
+       <div class="news-body">
+        <h3>
+         Öğrenci kulüplerinin 10 projesine ÜNİDES desteği
+        </h3>
+        <p>
+         ÜNİDES 7. Dönemi'nde KTÜ'den 4'ü ulusal, 6'sı yerel olmak üzere 10 proje destek almaya hak kazandı.
+        </p>
+        <details class="more">
+         <summary>
+          Ayrıntılar
+         </summary>
+         <p>
+          Program, Gençlik ve Spor Bakanlığı Gençlik Hizmetleri Genel Müdürlüğü tarafından yürütülüyor. Desteklenen projelerden bazıları:
+         </p>
+         <ul>
+          <li>
+           Karadeniz Bilişim Zirvesi 2027 (Yönetim Bilişim Sistemleri Kulübü, ulusal)
+          </li>
+          <li>
+           Başkent'te Silinmez İzler (Araştırma ve Kariyer Kulübü, ulusal)
+          </li>
+          <li>
+           Sürmene Teknoloji Elçileri (Hür Teknoloji Kulübü, yerel)
+          </li>
+          <li>
+           Kampüsten Kente: Genç Sürdürülebilirlik Elçileri (Sürdürülebilir Kampüs Kulübü, yerel)
+          </li>
+          <li>
+           Altın Dakikalar (KASIS, yerel)
+          </li>
+         </ul>
+         <p>
+          Tam liste için haberin kaynağına bakın.
+         </p>
+        
+       </div>
+      </article>
+     </div>
+    </div>
+   </section>
+   <!-- SAYILARLA KTÜ: üstte kampüs görüntüsü, altında öğrenci sayıları -->
+   <section class="section" id="sayilar">
+    <div class="wrap">
+     <h2>
+      Sayılarla KTÜ
+     </h2>
+     <figure class="photo">
+      <img alt="Kampüsün hava görüntüsü" src="img/kampus.jpg"/>
+      <figcaption>
+       Kampüsten hava görüntüsü
+      </figcaption>
+     </figure>
+     <div class="stat-main">
+      <strong data-count="31873">
+       31.873
+      </strong>
+      <span>
+       aktif öğrenci (4 Aralık 2026 itibarıyla)
+      </span>
+     </div>
+     <ul class="stats">
+      <li>
+       <strong data-count="21786">
+        21.786
+       </strong>
+       <span>
+        Lisans
+       </span>
+       <progress max="100" value="68.4">
+        68,4
+       </progress>
+       <em>
+        %68,4
+       </em>
+      </li>
+      <li>
+       <strong data-count="5152">
+        5.152
+       </strong>
+       <span>
+        Önlisans
+       </span>
+       <progress max="100" value="16.2">
+        16,2
+       </progress>
+       <em>
+        %16,2
+       </em>
+      </li>
+      <li>
+       <strong data-count="4935">
+        4.935
+       </strong>
+       <span>
+        Lisansüstü
+       </span>
+       <progress max="100" value="15.5">
+        15,5
+       </progress>
+       <em>
+        %15,5
+       </em>
+      </li>
+      <li>
+       <strong data-count="2351">
+        2.351
+       </strong>
+       <span>
+        uluslararası öğrenci, 105 farklı ülkeden
+       </span>
+      </li>
+     </ul>
+     <p class="note">
+      Lisansüstü öğrencilerin dağılımı: 3.758 tezli yüksek lisans, 292 tezsiz yüksek lisans, 885 doktora.
+     </p>
+    </div>
+   </section>
+   <!-- FAKÜLTELER: her <li> bir fakültedir; ekle/sil yapabilirsiniz -->
+   <section class="section alt" id="fakulteler">
+    <div class="wrap">
+     <h2>
+      12 fakülte
+     </h2>
+     <p class="lead">
+      KTÜ'nün akademik birimleri.
+     </p>
+     <ul class="fak-grid">
+      <li>
+       Diş Hekimliği Fakültesi
+      </li>
+      <li>
+       Eczacılık Fakültesi
+      </li>
+      <li>
+       Edebiyat Fakültesi
+      </li>
+      <li>
+       Fen Fakültesi
+      </li>
+      <li>
+       İktisadi ve İdari Bilimler Fakültesi
+      </li>
+      <li>
+       Mimarlık Fakültesi
+      </li>
+      <li>
+       Mühendislik Fakültesi
+      </li>
+      <li>
+       Of Teknoloji Fakültesi
+      </li>
+      <li>
+       Orman Fakültesi
+      </li>
+      <li>
+       Sağlık Bilimleri Fakültesi
+      </li>
+      <li>
+       Sürmene Deniz Bilimleri Fakültesi
+      </li>
+      <li>
+       Tıp Fakültesi
+      </li>
+     </ul>
+    </div>
+   </section>
+   <!-- KAMPÜSLER: 9 yerleşke, her <article> bir kampüstür -->
+   <section class="section" id="kampusler">
+    <div class="wrap">
+     <h2>
+      Trabzon'a yayılan 9 yerleşke
+     </h2>
+     <p class="lead">
+      Kampüsler ve içerdikleri başlıca birimler.
+     </p>
+     <div class="campus-grid">
+      <article class="campus">
+       <h3>
+        Kanuni Kampüsü (Ana Yerleşke)
+       </h3>
+       <p>
+        Rektörlük; Mühendislik, Mimarlık, Fen, Edebiyat, Orman ve İİBF fakülteleri; Tıp, Diş Hekimliği, Eczacılık ve Sağlık Bilimleri fakültelerinin bulunduğu Sağlık Yerleşkesi
+       </p>
+      </article>
+      <article class="campus">
+       <h3>
+        Sahil Kampüsü
+       </h3>
+       <p>
+        Deniz Bilimleri ve Teknolojisi Enstitüsü, Sahil Sosyal Tesisleri
+       </p>
+      </article>
+      <article class="campus">
+       <h3>
+        Sürmene Kampüsü
+       </h3>
+       <p>
+        Sürmene Deniz Bilimleri Fakültesi, Abdullah Kanca Meslek Yüksekokulu
+       </p>
+      </article>
+      <article class="campus">
+       <h3>
+        Muammer Dereli Kampüsü (Sürmene)
+       </h3>
+       <p>
+        Deniz Ulaştırma-İşletme Mühendisliği Bölümü
+       </p>
+      </article>
+      <article class="campus">
+       <h3>
+        Of Kampüsü
+       </h3>
+       <p>
+        Of Teknoloji Fakültesi
+       </p>
+      </article>
+      <article class="campus">
+       <h3>
+        Akçaabat Kampüsü
+       </h3>
+       <p>
+        Trabzon Meslek Yüksekokulu
+       </p>
+      </article>
+      <article class="campus">
+       <h3>
+        Araklı Kampüsü
+       </h3>
+       <p>
+        Araklı Meslek Yüksekokulu
+       </p>
+      </article>
+      <article class="campus">
+       <h3>
+        Arsin Kampüsü
+       </h3>
+       <p>
+        Arsin Meslek Yüksekokulu
+       </p>
+      </article>
+      <article class="campus">
+       <h3>
+        Maçka Kampüsü
+       </h3>
+       <p>
+        Maçka Meslek Yüksekokulu
+       </p>
+      </article>
+     </div>
+    </div>
+   </section>
+  </main>
+  <!-- ALT BİLGİ (footer): iletişim + sosyal medya. Her sayfada aynıdır -->
+  <footer class="site-footer">
+   <div class="foot-grid">
+    <div>
+     <div class="foot-brand">
+      <img alt="Karadeniz Teknik Üniversitesi 1955 logosu" class="logo" height="56" src="img/ktu-logo.png" width="125"/>
+      <p class="foot-title">
+       Karadeniz Teknik Üniversitesi
+      </p>
+     </div>
+     <p>
+      Karadeniz Teknik Üniversitesi, 61080, Trabzon, Türkiye
+     </p>
+    </div>
+    <div>
+     <p class="foot-title">
+      İletişim
+     </p>
+     <p>
+      +90 462 377 3000
+      <br/>
+      +90 462 325 3205
+      <br/>
+      kik@ktu.edu.tr
+     </p>
+    </div>
+    <div>
+     <p class="foot-title">
+      Bizi takip edin
+     </p>
+     <ul class="social">
+      <li>
+       <a href="https://www.instagram.com/tcktu1955" rel="noopener" target="_blank">
+        Instagram
+       </a>
+      </li>
+      <li>
+       <a href="https://x.com/tcktu1955" rel="noopener" target="_blank">
+        X (Twitter)
+       </a>
+      </li>
+      <li>
+       <a href="https://www.linkedin.com/school/ktu1955/" rel="noopener" target="_blank">
+        LinkedIn
+       </a>
+      </li>
+      <li>
+       <a href="https://www.youtube.com/tcktu1955" rel="noopener" target="_blank">
+        YouTube
+       </a>
+      </li>
+      <li>
+       <a href="https://www.facebook.com/tcktu1955" rel="noopener" target="_blank">
+        Facebook
+       </a>
+      </li>
+     </ul>
+    </div>
+   </div>
+   <p class="copy">
+    Bu site, Web Tasarımı dersi kapsamında Taha Kemal Bebek ve Furkan Akkoyun tarafından hazırlanmış bir öğrenci projesidir; resmi site değildir. Resmi site:
+    <a href="https://www.ktu.edu.tr/" rel="noopener" target="_blank">
+     ktu.edu.tr
+    </a>
+   </p>
+  </footer>
+  <script src="js/main.js">
+  </script>
+ </body>
+</html>

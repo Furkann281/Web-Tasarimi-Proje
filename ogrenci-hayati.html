@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="tr">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Öğrenci Hayatı | Karadeniz Teknik Üniversitesi
+  </title>
+  <link href="img/favicon.png" rel="icon"/>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+  <link href="css/style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <!-- ÜST MENÜ (header): logo + menü. Her sayfada aynıdır -->
+  <header class="site-header">
+   <div class="bar">
+    <a class="brand" href="index.html">
+     <img alt="Karadeniz Teknik Üniversitesi 1955 logosu" class="logo" height="48" src="img/ktu-logo.png" width="107"/>
+    </a>
+    <button aria-controls="nav" aria-expanded="false" class="menu-btn">
+     Menü
+    </button>
+    <nav aria-label="Ana menü" id="nav">
+     <ul>
+      <li>
+       <a href="index.html">
+        Ana Sayfa
+       </a>
+      </li>
+      <li class="has-sub">
+       <a href="tarihce.html">
+        Kurumsal
+       </a>
+       <ul class="sub">
+        <li>
+         <a href="tarihce.html">
+          Tarihçe
+         </a>
+        </li>
+        <li>
+         <a href="index.html#fakulteler">
+          Fakülteler
+         </a>
+        </li>
+        <li>
+         <a href="index.html#kampusler">
+          Kampüsler
+         </a>
+        </li>
+       </ul>
+      </li>
+      <li class="has-sub">
+       <a aria-current="page" href="ogrenci-hayati.html">
+        Öğrenci Hayatı
+       </a>
+       <ul class="sub">
+        <li>
+         <a href="ogrenci-hayati.html#takvim">
+          Akademik Takvim
+         </a>
+        </li>
+        <li>
+         <a href="ogrenci-hayati.html#yemek">
+          Yemek Listesi
+         </a>
+        </li>
+       </ul>
+      </li>
+      <li>
+       <a href="haberler.html">
+        Haberler
+       </a>
+      </li>
+      <li>
+       <a href="https://bys.ktu.edu.tr/" rel="noopener" target="_blank">
+        Öğrenci Bilgi Sistemi
+       </a>
+      </li>
+      <li>
+       <a href="iletisim.html">
+        İletişim
+       </a>
+      </li>
+     </ul>
+    </nav>
+   </div>
+  </header>
+  <main>
+   <!-- SAYFA BAŞLIĞI -->
+   <section class="page-head photo-head">
+    <div class="wrap">
+     <h1>
+      Öğrenci Hayatı
+     </h1>
+     <p class="lead">
+      Akademik takvim ve yemek hizmeti, tek yerde.
+     </p>
+    </div>
+   </section>
+   <section class="section">
+    <div class="wrap">
+     <!-- SEKME BUTONLARI: data-tab değeri aşağıdaki panelin id'siyle aynı olmalı -->
+     <div class="tabs" role="tablist">
+      <button class="chip active" data-tab="takvim" role="tab">
+       Akademik Takvim
+      </button>
+      <button class="chip" data-tab="yemek" role="tab">
+       Yemek Listesi
+      </button>
+     </div>
+     <!-- AKADEMİK TAKVİM PANELİ: her <details> bir yıl, linkler PDF'e gider -->
+     <div class="panel" id="takvim">
+      <h2>
+       Akademik takvim
+      </h2>
+      <p class="lead">
+       Takvimler Öğrenci İşleri Daire Başkanlığı'nın resmi PDF dosyalarına bağlanır. Daha eski yıllar için
+       <a href="https://www.ktu.edu.tr/oidb/akademiktakvim" rel="noopener" target="_blank">
+        resmi sayfaya
+       </a>
+       bakın.
+      </p>
+      <details class="year" open="">
+       <summary>
+        2026-2027 Eğitim-Öğretim Yılı
+       </summary>
+       <ul>
+        <li>
+         <a href="https://www.ktu.edu.tr/dosyalar/oidb_CiXIf.pdf" rel="noopener" target="_blank">
+          Lisans ve Önlisans Akademik Takvimi
+         </a>
+        </li>
+        <li>
+         <a href="https://www.ktu.edu.tr/dosyalar/oidb_aoDJr.pdf" rel="noopener" target="_blank">
+          Tıp Fakültesi Akademik Takvimi
+         </a>
+        </li>
+        <li>
+         <a href="https://www.ktu.edu.tr/dosyalar/oidb_1vjdI.pdf" rel="noopener" target="_blank">
+          Diş Hekimliği Fakültesi Akademik Takvimi
+         </a>
+        </li>
+        <li>
+         <a href="https://www.ktu.edu.tr/dosyalar/oidb_4TFAL.pdf" rel="noopener" target="_blank">
+          Lisansüstü Akademik Takvimi
+         </a>
+        </li>
+        <li>
+         <a href="https://www.ktu.edu.tr/dosyalar/ydyo_7ArrQ.pdf" rel="noopener" target="_blank">
+          Yabancı Diller Yüksek Okulu Düzey Belirleme ve İngilizce Yeterlilik Sınavları Takvimi
+         </a>
+        </li>
+       </ul>
+      </details>
+      <details class="year">
+       <summary>
+        2025-2026 Eğitim-Öğretim Yılı
+       </summary>
+       <ul>
+        <li>
+         <a href="https://www.ktu.edu.tr/dosyalar/oidb_yfJmE.pdf" rel="noopener" target="_blank">
+          Lisans ve Önlisans Akademik Takvimi
+         </a>
+        </li>
+        <li>
+         <a href="https://www.ktu.edu.tr/dosyalar/oidb_q0tyP.pdf" rel="noopener" target="_blank">
+          Düzey Belirleme ve İngilizce Yeterlilik (Muafiyet) Sınavları Takvimi
+         </a>
+        </li>
+        <li>
+         <a href="https://www.ktu.edu.tr/dosyalar/oidb_DD1JC.pdf" rel="noopener" target="_blank">
+          Lisansüstü Akademik Takvimi
+         </a>
+        </li>
+        <li>
+         <a href="https://www.ktu.edu.tr/dosyalar/oidb_Mz9rg.pdf" rel="noopener" target="_blank">
+          Tıp Fakültesi Akademik Takvimi
+         </a>
+        </li>
+        <li>
+         <a href="https://www.ktu.edu.tr/dosyalar/oidb_SPbwo.pdf" rel="noopener" target="_blank">
+          Diş Hekimliği Fakültesi Akademik Takvimi
+         </a>
+        </li>
+        <li>
+         <a href="https://www.ktu.edu.tr/dosyalar/oidb_BMa33.pdf" rel="noopener" target="_blank">
+          YDYO Yabancı Diller Bölümü Akademik Takvimi
+         </a>
+        </li>
+       </ul>
+      </details>
+      <details class="year">
+       <summary>
+        2024-2025 Eğitim-Öğretim Yılı
+       </summary>
+       <ul>
+        <li>
+         <a href="https://www.ktu.edu.tr/dosyalar/oidb_1Rqtc.pdf" rel="noopener" target="_blank">
+          Lisans ve Önlisans Akademik Takvimi
+         </a>
+        </li>
+        <li>
+         <a href="https://www.ktu.edu.tr/dosyalar/oidb_GnLnc.pdf" rel="noopener" target="_blank">
+          Diş Hekimliği Fakültesi Akademik Takvimi
+         </a>
+        </li>
+        <li>
+         <a href="https://www.ktu.edu.tr/dosyalar/oidb_nGpkO.pdf" rel="noopener" target="_blank">
+          Tıp Fakültesi Akademik Takvimi
+         </a>
+        </li>
+        <li>
+         <a href="https://www.ktu.edu.tr/dosyalar/oidb_AIhwq.pdf" rel="noopener" target="_blank">
+          Lisansüstü Akademik Takvimi
+         </a>
+        </li>
+        <li>
+         <a href="https://www.ktu.edu.tr/dosyalar/ydyo_a6995.pdf" rel="noopener" target="_blank">
+          YDYO Yabancı Diller Bölümü (İngilizce Hazırlık) Akademik Takvimi
+         </a>
+        </li>
+       </ul>
+      </details>
+      <details class="year">
+       <summary>
+        2023-2024 Eğitim-Öğretim Yılı
+       </summary>
+       <ul>
+        <li>
+         <a href="https://www.ktu.edu.tr/dosyalar/oidb_053f7.pdf" rel="noopener" target="_blank">
+          Lisans ve Önlisans Akademik Takvimi
+         </a>
+        </li>
+        <li>
+         <a href="https://www.ktu.edu.tr/dosyalar/oidb_e582f.pdf" rel="noopener" target="_blank">
+          Diş Hekimliği Fakültesi Akademik Takvimi
+         </a>
+        </li>
+        <li>
+         <a href="https://www.ktu.edu.tr/dosyalar/oidb_c5c00.pdf" rel="noopener" target="_blank">
+          Tıp Fakültesi Akademik Takvimi
+         </a>
+        </li>
+        <li>
+         <a href="https://www.ktu.edu.tr/dosyalar/oidb_bfb2b.pdf" rel="noopener" target="_blank">
+          Lisansüstü Akademik Takvimi
+         </a>
+        </li>
+        <li>
+         <a href="https://www.ktu.edu.tr/dosyalar/oidb_glB1l.pdf" rel="noopener" target="_blank">
+          YDYO Yabancı Diller Bölümü (İngilizce Hazırlık) Akademik Takvimi
+         </a>
+        </li>
+       </ul>
+      </details>
+      <details class="year">
+       <summary>
+        2022-2023 Eğitim-Öğretim Yılı
+       </summary>
+       <ul>
+        <li>
+         <a href="https://www.ktu.edu.tr/dosyalar/oidb_ab21e.pdf" rel="noopener" target="_blank">
+          Lisans ve Önlisans Akademik Takvimi
+         </a>
+        </li>
+        <li>
+         <a href="https://www.ktu.edu.tr/dosyalar/medtip_af9b3.pdf" rel="noopener" target="_blank">
+          Tıp Fakültesi Akademik Takvimi
+         </a>
+        </li>
+        <li>
+         <a href="https://www.ktu.edu.tr/dosyalar/oidb_8a517.pdf" rel="noopener" target="_blank">
+          Diş Hekimliği Fakültesi Akademik Takvimi
+         </a>
+        </li>
+        <li>
+         <a href="https://www.ktu.edu.tr/dosyalar/oidb_583d1.pdf" rel="noopener" target="_blank">
+          Lisansüstü Akademik Takvimi
+         </a>
+        </li>
+        <li>
+         <a href="https://www.ktu.edu.tr/dosyalar/ydyo_a6995.pdf" rel="noopener" target="_blank">
+          YDYO Düzey Belirleme ve Muafiyet Sınavları Takvimi
+         </a>
+        </li>
+       </ul>
+      </details>
+      <details class="year">
+       <summary>
+        2021-2022 Eğitim-Öğretim Yılı
+       </summary>
+       <ul>
+        <li>
+         <a href="https://www.ktu.edu.tr/dosyalar/oidb_1c6a5.pdf" rel="noopener" target="_blank">
+          Lisans ve Önlisans Akademik Takvimi
+         </a>
+        </li>
+        <li>
+         <a href="https://www.ktu.edu.tr/dosyalar/oidb_b0fd5.pdf" rel="noopener" target="_blank">
+          Lisansüstü Akademik Takvimi
+         </a>
+        </li>
+        <li>
+         <a href="https://www.ktu.edu.tr/dosyalar/oidb_12435.pdf" rel="noopener" target="_blank">
+          Tıp Fakültesi Akademik Takvimi
+         </a>
+        </li>
+        <li>
+         <a href="https://www.ktu.edu.tr/dosyalar/oidb_2ee00.pdf" rel="noopener" target="_blank">
+          Diş Hekimliği Fakültesi Akademik Takvimi
+         </a>
+        </li>
+        <li>
+         <a href="https://www.ktu.edu.tr/dosyalar/ydyo_5d879.pdf" rel="noopener" target="_blank">
+          YDYO Yabancı Diller Bölümü Akademik Takvimi
+         </a>
+        </li>
+       </ul>
+      </details>
+      <details class="year">
+       <summary>
+        2020-2021 Eğitim-Öğretim Yılı
+       </summary>
+       <ul>
+        <li>
+         <a href="https://www.ktu.edu.tr/dosyalar/oidb_8db5f.pdf" rel="noopener" target="_blank">
+          Lisans ve Önlisans Akademik Takvimi
+         </a>
+        </li>
+        <li>
+         <a href="https://www.ktu.edu.tr/dosyalar/oidb_11684.pdf" rel="noopener" target="_blank">
+          Lisansüstü Akademik Takvimi
+         </a>
+        </li>
+       </ul>
+      </details>
+     </div>
+     <!-- YEMEK LİSTESİ PANELİ -->
+     <div class="panel" hidden="" id="yemek">
+      <h2>
+       Yemek listesi
+      </h2>
+      <div class="info-box">
+       <h3>
+        Yemek hizmetinden yararlanma
+       </h3>
+       <p>
+        Kanuni Yerleşkesi'nde öğrenciler, akademik ve idari personel yemek hizmetinden kimlik kartlarına öğün yükleyerek yararlanır.
+       </p>
+       <p>
+        Öğün yükleme işlemi
+        <a href="https://kampuskart.ktu.edu.tr" rel="noopener" target="_blank">
+         kampuskart.ktu.edu.tr
+        </a>
+        adresinden yapılır.
+       </p>
+       <p>
+        Haftalık öğün yükleme, bir önceki haftanın Pazartesi 00.00 ile Cuma 13.00 saatleri arasında yapılır.
+       </p>
+       <p>
+        Öğün yükleme kılavuzu Sağlık, Kültür ve Spor Daire Başkanlığı'nın web sayfasındadır.
+       </p>
+       <a class="btn primary" href="https://sks.ktu.edu.tr/yemeklistesi" rel="noopener" target="_blank">
+        Güncel yemek listesini aç
+       </a>
+      </div>
+      <div class="info-box">
+       <h3>
+        Sağlık, Kültür ve Spor Daire Başkanlığı
+       </h3>
+       <p>
+        Kanuni Kampüsü, 61080 Trabzon
+        <br/>
+        medikososyal@ktu.edu.tr
+        <br/>
+        +90 462 325 3166
+        <br/>
+        +90 462 325 8430
+       </p>
+      </div>
+     </div>
+    </div>
+   </section>
+  </main>
+  <!-- ALT BİLGİ (footer): iletişim + sosyal medya. Her sayfada aynıdır -->
+  <footer class="site-footer">
+   <div class="foot-grid">
+    <div>
+     <div class="foot-brand">
+      <img alt="Karadeniz Teknik Üniversitesi 1955 logosu" class="logo" height="56" src="img/ktu-logo.png" width="125"/>
+      <p class="foot-title">
+       Karadeniz Teknik Üniversitesi
+      </p>
+     </div>
+     <p>
+      Karadeniz Teknik Üniversitesi, 61080, Trabzon, Türkiye
+     </p>
+    </div>
+    <div>
+     <p class="foot-title">
+      İletişim
+     </p>
+     <p>
+      +90 462 377 3000
+      <br/>
+      +90 462 325 3205
+      <br/>
+      kik@ktu.edu.tr
+     </p>
+    </div>
+    <div>
+     <p class="foot-title">
+      Bizi takip edin
+     </p>
+     <ul class="social">
+      <li>
+       <a href="https://www.instagram.com/tcktu1955" rel="noopener" target="_blank">
+        Instagram
+       </a>
+      </li>
+      <li>
+       <a href="https://x.com/tcktu1955" rel="noopener" target="_blank">
+        X (Twitter)
+       </a>
+      </li>
+      <li>
+       <a href="https://www.linkedin.com/school/ktu1955/" rel="noopener" target="_blank">
+        LinkedIn
+       </a>
+      </li>
+      <li>
+       <a href="https://www.youtube.com/tcktu1955" rel="noopener" target="_blank">
+        YouTube
+       </a>
+      </li>
+      <li>
+       <a href="https://www.facebook.com/tcktu1955" rel="noopener" target="_blank">
+        Facebook
+       </a>
+      </li>
+     </ul>
+    </div>
+   </div>
+   <p class="copy">
+    Bu site, Web Tasarımı dersi kapsamında Taha Kemal Bebek ve Furkan Akkoyun tarafından hazırlanmış bir öğrenci projesidir; resmi site değildir. Resmi site:
+    <a href="https://www.ktu.edu.tr/" rel="noopener" target="_blank">
+     ktu.edu.tr
+    </a>
+   </p>
+  </footer>
+  <script src="js/main.js">
+  </script>
+ </body>
+</html>
